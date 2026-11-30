@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitades · Actividad urbana y seguridad en dos barrios puerto</title>
+  <meta name="description" content="Visualización de las coincidencias y contradicciones entre las percepciones de actividad urbana y seguridad en las calles portuarias de Valparaíso y Buenos Aires.">
+  <meta property="og:title" content="Mitades · Actividad urbana y seguridad en dos barrios puerto">
+  <meta property="og:description" content="Ocho calles, dos puertos, dos mitades: dónde coinciden y dónde se contradicen la actividad urbana y la seguridad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="javascript/script.js" defer></script>
+</head>
+<body class="pagina-index">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html" aria-label="Mitades, inicio">
+      <svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg>
+      <span class="marca__nombre">Mitades</span>
+      <span class="marca__bajada">Actividad y seguridad en dos barrios puerto</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#portada">Portada</a></li>
+        <li><a href="#calles">Visualización</a></li>
+        <li><a href="about.html">Acerca</a></li>
+        <li><a href="about.html#fuentes">Fuentes</a></li>
+      </ul>
+    </nav>
+    <button class="boton boton--borde boton--chico" type="button" data-abrir-leer>¿Cómo leer?</button>
+  </header>
+
+  <main id="contenido">
+
+    <section id="portada" class="momento portada" aria-labelledby="titulo-portada">
+      <div class="portada__esfera" aria-hidden="true">
+        <svg id="esfera-portada" viewBox="-300 -300 600 600"></svg>
+      </div>
+      <div class="portada__texto">
+        <p class="antetitulo"><a class="enlace-taller" href="https://wiki.ead.pucv.cl/Taller_de_Dise%C3%B1o_de_Servicios_2026#Visualizaci%C3%B3n_de_Datos_Interactiva" target="_blank" rel="noopener">Taller de Diseño de Servicios · PUCV · 2026</a></p>
+        <h1 id="titulo-portada">Mitades</h1>
+        <p class="pregunta">¿Qué coincidencias y contradicciones existen entre las percepciones de actividad urbana y seguridad en las calles portuarias?</p>
+        <p class="portada__contexto">Entre Plaza Sotomayor y Plaza Echaurren, en Valparaíso, y en el sector portuario de Buenos Aires, peatones depositaron fichas para responder qué calle prefieren recorrer y cuál evitar. Esta visualización separa dos de esas razones —la actividad urbana y la seguridad— y las pone cara a cara. La esfera exterior es Valparaíso; la interior, Buenos Aires.</p>
+        <ul class="cifras">
+          <li><strong data-cifra="fichas">423</strong><span>fichas</span></li>
+          <li><strong>9</strong><span>jornadas</span></li>
+          <li><strong>8</strong><span>calles</span></li>
+          <li><strong>2</strong><span>puertos</span></li>
+        </ul>
+        <a class="boton" href="#calles">Comenzar</a>
+      </div>
+    </section>
+
+    <section id="calles" class="momento momento--principal" aria-labelledby="titulo-calles">
+      <div class="cabeza-fila">
+        <header class="momento__cabeza">
+          <p class="antetitulo">01 · Vista general</p>
+          <h2 id="titulo-calles">Dos barrios puerto, ocho calles</h2>
+          <p class="momento__bajada">Abre la cápsula y haz clic en una calle para juntar sus mitades y ver su ficha.</p>
+        </header>
+        <div class="selector-ciudad" role="group" aria-label="Elegir puerto" data-selector-ciudad></div>
+      </div>
+
+      <div class="reproductor reproductor--capsula" data-reproductor>
+        <button class="boton boton--chico reproductor__boton" type="button" data-accion><span class="reproductor__luz" aria-hidden="true"></span><span data-texto>Abrir la cápsula</span></button>
+        <div class="reproductor__linea">
+          <input type="range" min="0" max="1000" value="0" aria-label="Apertura de la cápsula" data-avance>
+          <div class="reproductor__marcas" aria-hidden="true"><span>cerrada</span><span>abierta</span></div>
+          <p class="reproductor__pista" aria-live="polite"></p>
+        </div>
+        <div class="reproductor__velocidad" role="group" aria-label="Velocidad de la animación">
+          <span>Velocidad</span>
+          <button type="button" data-vel="0.5" aria-pressed="false">0,5×</button>
+          <button type="button" data-vel="1" aria-pressed="true">1×</button>
+          <button type="button" data-vel="2" aria-pressed="false">2×</button>
+        </div>
+      </div>
+
+      <div class="escena escena-calles">
+        <aside class="leyenda leyenda--izquierda" data-leyenda aria-label="Leyenda de la vista general">
+          <button class="leyenda__pestana" type="button" aria-expanded="false" aria-controls="leyenda-calles">
+            <svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg>
+            <span class="leyenda__rotulo">Leyenda</span>
+          </button>
+          <div class="leyenda__panel" id="leyenda-calles">
+            <div class="leyenda__cabeza">
+              <p class="leyenda__titulo">Cómo se lee</p>
+              <button class="boton-cruz" type="button" data-cerrar-leyenda aria-label="Cerrar leyenda"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+            </div>
+            <dl class="leyenda__lista">
+              <div><dt><svg class="leyenda__mini" data-mini="color" viewBox="-40 -40 80 80" aria-hidden="true"></svg>Color</dt><dd><span><i class="punto punto--pos"></i>positiva · prefiero recorrerla</span><span><i class="punto punto--neg"></i>negativa · prefiero evitarla</span></dd></div>
+              <div><dt><svg class="leyenda__mini" data-mini="lados" viewBox="-40 -40 80 80" aria-hidden="true"></svg>Lados</dt><dd>izquierda: actividad urbana<br>derecha: seguridad</dd></div>
+              <div><dt><svg class="leyenda__mini" data-mini="degradado" viewBox="-40 -40 80 80" aria-hidden="true"></svg>Degradado</dt><dd>las negativas forman el centro y las positivas el borde, en la misma proporción</dd></div>
+              <div><dt><svg class="leyenda__mini" data-mini="tamano" viewBox="-40 -40 80 80" aria-hidden="true"></svg>Tamaño</dt><dd>el área de cada mitad crece con sus fichas<span class="leyenda__escala" data-escala></span></dd></div>
+              <div><dt><svg class="leyenda__mini" data-mini="capas" viewBox="-40 -40 80 80" aria-hidden="true"></svg>Capas</dt><dd>por fuera la calle con más fichas; al centro, la con menos</dd></div>
+              <div><dt><span class="leyenda__simbolo" aria-hidden="true">= ≠</span>Relación</dt><dd>= coinciden: ambas mitades con el mismo color dominante<br>≠ se contradicen: una naranja y otra azul</dd></div>
+            </dl>
+            <button class="boton boton--texto boton--chico" type="button" data-abrir-leer>Ver el camino paso a paso</button>
+          </div>
+        </aside>
+
+        <figure class="vis vis--calles">
+          <svg id="vis-calles" class="vis-capsula" viewBox="-600 -310 1200 566" role="img" aria-label="Cuatro calles como mitades anidadas que se abren por capas.">
+          </svg>
+        </figure>
+
+        <aside class="ficha-calle" aria-live="polite" hidden>
+          <button class="boton-cruz ficha-calle__cerrar" type="button" aria-label="Cerrar ficha"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+          <div class="ficha-calle__contenido"></div>
+        </aside>
+      </div>
+
+      <div class="controles">
+        <div class="chips chips-calles" role="group" aria-label="Elegir calle"></div>
+        <p class="estado" data-estado aria-live="polite"></p>
+        <button class="boton boton--borde boton--chico" type="button" data-recorrer aria-pressed="false">Recorrer las cuatro</button>
+      </div>
+    </section>
+
+    <section id="fichas" class="momento momento--principal" aria-labelledby="titulo-fichas">
+      <div class="cabeza-fila">
+        <header class="momento__cabeza">
+          <p class="antetitulo">02 · De la mitad a la ficha</p>
+          <h2 id="titulo-fichas">Cada mitad está hecha de fichas</h2>
+          <p class="momento__bajada">Transforma las mitades y mira cada ficha por separado. Todas las jornadas sumadas, sin separar por fecha.</p>
+        </header>
+        <div class="cabeza-fila__lado">
+          <div class="contadores" aria-live="polite">
+            <p class="contador"><span class="contador__numero" id="cuenta-total">0</span><span class="contador__etiqueta">fichas</span></p>
+            <p class="contador contador--pos"><span class="contador__numero" id="cuenta-pos">0</span><span class="contador__etiqueta">positivas</span></p>
+            <p class="contador contador--neg"><span class="contador__numero" id="cuenta-neg">0</span><span class="contador__etiqueta">negativas</span></p>
+          </div>
+          <div class="chips chips--chicos" role="group" aria-label="Filtrar por variable" id="filtro-fichas">
+            <button class="chip" type="button" data-variable="todas" aria-pressed="true">Ambas variables</button>
+            <button class="chip" type="button" data-variable="actividad" aria-pressed="false">Actividad urbana</button>
+            <button class="chip" type="button" data-variable="seguridad" aria-pressed="false">Seguridad</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fila-controles">
+        <div class="reproductor reproductor--fichas" data-reproductor>
+          <button class="boton boton--chico reproductor__boton" type="button" data-accion><span class="reproductor__luz" aria-hidden="true"></span><span data-texto>Transformar en fichas</span></button>
+          <div class="reproductor__linea">
+            <input type="range" min="0" max="1000" value="0" aria-label="De mitades a fichas" data-avance>
+            <ol class="reproductor__marcas reproductor__marcas--pasos" id="pasos-fichas" aria-live="polite">
+              <li class="is-activo">mitades: la calle como un todo</li>
+              <li>se abren y se desarman</li>
+              <li>cada ficha en su lugar</li>
+            </ol>
+          <p class="reproductor__pista" aria-live="polite"></p>
+          </div>
+          <div class="reproductor__velocidad" role="group" aria-label="Velocidad de la animación">
+            <span>Velocidad</span>
+            <button type="button" data-vel="0.5" aria-pressed="false">0,5×</button>
+            <button type="button" data-vel="1" aria-pressed="true">1×</button>
+            <button type="button" data-vel="2" aria-pressed="false">2×</button>
+          </div>
+        </div>
+        <div class="selector-ciudad selector-ciudad--chico" role="group" aria-label="Elegir puerto" data-selector-ciudad></div>
+      </div>
+
+      <figure class="vis vis--fichas">
+        <svg id="vis-fichas" viewBox="0 0 1200 600" role="img" aria-label="Las mitades de cada calle se desarman en sus fichas, positivas sobre la línea y negativas bajo ella.">
+        </svg>
+      </figure>
+
+    </section>
+
+    <section id="puertos" class="momento momento--principal" aria-labelledby="titulo-puertos">
+      <header class="momento__cabeza momento__cabeza--ancha">
+        <p class="antetitulo">03 · Comparación entre puertos</p>
+        <h2 id="titulo-puertos">Dos puertos, un punto de encuentro</h2>
+        <p class="momento__bajada">Las fichas viajan al centro y se apilan en capas. Cada ciudad ocupa la misma mitad: se comparan proporciones.</p>
+      </header>
+
+      <div class="reproductor reproductor--mosaico" data-reproductor>
+        <button class="boton boton--chico reproductor__boton" type="button" data-accion><span class="reproductor__luz" aria-hidden="true"></span><span data-texto>Armar el mosaico</span></button>
+        <div class="reproductor__linea">
+          <input type="range" min="0" max="1000" value="0" aria-label="Armado del mosaico" data-avance>
+          <div class="reproductor__marcas" aria-hidden="true"><span>en cada calle</span><span>en capas</span></div>
+          <p class="reproductor__pista" aria-live="polite"></p>
+        </div>
+        <div class="reproductor__velocidad" role="group" aria-label="Velocidad de la animación">
+          <span>Velocidad</span>
+          <button type="button" data-vel="0.5" aria-pressed="false">0,5×</button>
+          <button type="button" data-vel="1" aria-pressed="true">1×</button>
+          <button type="button" data-vel="2" aria-pressed="false">2×</button>
+        </div>
+        <button class="boton boton--borde boton--chico" type="button" id="aplanar-puertos" aria-pressed="false">Ver plano</button>
+      </div>
+
+      <div class="escena escena-puertos">
+        <figure class="vis vis--puertos">
+          <svg id="vis-puertos" viewBox="0 92 1200 566" role="img" aria-label="Mosaico circular en capas: la mitad izquierda reúne las cuatro calles de Valparaíso y la mitad derecha las de Buenos Aires.">
+          </svg>
+          <figcaption class="lectura-dinamica" id="lectura-puertos" aria-live="polite"></figcaption>
+        </figure>
+
+        <aside class="leyenda leyenda--derecha" data-leyenda aria-label="Leyenda del mosaico">
+          <button class="leyenda__pestana" type="button" aria-expanded="false" aria-controls="leyenda-puertos">
+            <svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg>
+            <span class="leyenda__rotulo">Leyenda</span>
+          </button>
+          <div class="leyenda__panel" id="leyenda-puertos">
+            <div class="leyenda__cabeza">
+              <p class="leyenda__titulo">El mosaico</p>
+              <button class="boton-cruz" type="button" data-cerrar-leyenda aria-label="Cerrar leyenda"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+            </div>
+            <ul class="leyenda__breve">
+              <li><i class="muestra muestra--anillo"></i><span><strong>Cada anillo, una calle.</strong> Al centro y más alta, la de menos fichas.</span></li>
+              <li><i class="muestra muestra--eje"></i><span><strong>Atrás, actividad; adelante, seguridad.</strong></span></li>
+              <li><i class="muestra muestra--pos"></i><span><strong>Naranja</strong> · predominan las positivas</span></li>
+              <li><i class="muestra muestra--neg"></i><span><strong>Azul</strong> · predominan las negativas</span></li>
+              <li><i class="muestra muestra--mezcla"></i><span><strong>Lila</strong> · valoraciones parejas</span></li>
+              <li><i class="muestra muestra--coincide"></i><span><strong>Un solo tono:</strong> coinciden</span></li>
+              <li><i class="muestra muestra--contradice"></i><span><strong>De naranja a azul:</strong> se contradicen</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="lectura" class="momento momento--principal" aria-labelledby="titulo-lectura">
+      <div class="lectura">
+        <header class="momento__cabeza lectura__texto">
+          <p class="antetitulo">04 · La respuesta</p>
+          <h2 id="titulo-lectura">Dónde coinciden y dónde se contradicen</h2>
+          <p class="momento__bajada">Cada calle se ubica según el balance de su actividad (horizontal) y de su seguridad (vertical).</p>
+          <ul class="cuadrantes" id="leyenda-cuadrantes">
+            <li><button type="button" data-cuadrante="a" aria-pressed="false"><span class="cuadrante-marca cuadrante-marca--a">A</span><span><strong>Coinciden a favor</strong>ambas positivas</span><em data-cuenta-cuadrante="a"></em></button></li>
+            <li><button type="button" data-cuadrante="b" aria-pressed="false"><span class="cuadrante-marca cuadrante-marca--b">B</span><span><strong>Coinciden en contra</strong>ambas negativas</span><em data-cuenta-cuadrante="b"></em></button></li>
+            <li><button type="button" data-cuadrante="c" aria-pressed="false"><span class="cuadrante-marca cuadrante-marca--c">C</span><span><strong>Se contradicen</strong>actividad + / seguridad −</span><em data-cuenta-cuadrante="c"></em></button></li>
+            <li><button type="button" data-cuadrante="d" aria-pressed="false"><span class="cuadrante-marca cuadrante-marca--d">D</span><span><strong>Se contradicen</strong>actividad − / seguridad +</span><em data-cuenta-cuadrante="d"></em></button></li>
+          </ul>
+          <p class="nota"><span class="muestra-punto"></span>Valparaíso <span class="muestra-punto muestra-punto--ba"></span>Buenos Aires · más lejos del cruce, más marcada la tendencia.</p>
+        </header>
+        <figure class="vis vis--lectura">
+          <svg id="vis-lectura" viewBox="-390 -390 780 780" role="img" aria-label="Cuadrado girado en cuatro zonas. Serrano, Cochrane y Azopardo en se contradicen; Blanco, Errázuriz, Paseo Colón, Ingeniero Huergo y Alicia Moreau de Justo en coinciden en contra.">
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section id="cierre" class="momento cierre" aria-labelledby="titulo-cierre">
+      <div class="cierre__caja">
+        <svg class="cierre__esfera" id="esfera-cierre" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+        <div>
+          <p class="antetitulo">05 · Acerca del proyecto</p>
+          <h2 id="titulo-cierre">Detrás de las mitades</h2>
+          <p>Cómo se levantaron las fichas en terreno, cómo se separó y contó cada una, por qué una esfera partida y de dónde viene cada dato. Todo eso está en Acerca del proyecto.</p>
+          <p class="cierre__acciones">
+            <a class="boton" href="about.html">Ir a Acerca del proyecto</a>
+            <a class="boton boton--borde" href="about.html#proceso">Proceso de diseño</a>
+            <a class="boton boton--borde" href="about.html#fuentes">Datos y fuentes</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__marca"><svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg> Mitades · <a href="https://wiki.ead.pucv.cl/Taller_de_Dise%C3%B1o_de_Servicios_2026#Visualizaci%C3%B3n_de_Datos_Interactiva" target="_blank" rel="noopener">Taller de Diseño de Servicios PUCV · 2026</a></p>
+    <p><a href="about.html">Acerca del proyecto</a></p>
+  </footer>
+
+  <nav class="linea-tiempo" aria-label="Momentos de la visualización">
+    <div class="linea-tiempo__barra" aria-hidden="true"><span></span></div>
+    <ol>
+      <li><a href="#portada">Portada</a></li>
+      <li><a href="#calles">Calles</a></li>
+      <li><a href="#fichas">Fichas</a></li>
+      <li><a href="#puertos">Puertos</a></li>
+      <li><a href="#lectura">Respuesta</a></li>
+      <li><a href="#cierre">Acerca</a></li>
+    </ol>
+  </nav>
+
+  <dialog id="como-leer" class="dialogo" aria-labelledby="titulo-leer">
+    <div class="dialogo__caja">
+      <header class="dialogo__cabeza">
+        <p class="antetitulo">Camino opcional</p>
+        <h2 id="titulo-leer">¿Cómo leer las mitades?</h2>
+        <button class="boton-cruz dialogo__cerrar" type="button" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+      </header>
+      <ol class="camino" id="camino-pasos">
+        <li class="camino__paso is-activo">
+          <svg class="camino__vis" viewBox="-200 -110 400 220" aria-hidden="true" data-ejemplo="mitades"></svg>
+          <h3>1 · Una calle, dos mitades</h3>
+          <p>La mitad izquierda es la <strong>actividad urbana</strong> y la derecha la <strong>seguridad</strong>. El <strong>tamaño</strong> es la cantidad: el área de cada mitad crece con sus fichas.</p>
+        </li>
+        <li class="camino__paso">
+          <svg class="camino__vis" viewBox="-200 -110 400 220" aria-hidden="true" data-ejemplo="color"></svg>
+          <h3>2 · El color es la valoración</h3>
+          <p><strong class="texto-pos">Naranja</strong>: fichas positivas. <strong class="texto-neg">Azul</strong>: fichas negativas. Cuando hay de ambas, el azul queda al centro y el naranja al borde, en la misma proporción.</p>
+        </li>
+        <li class="camino__paso">
+          <svg class="camino__vis" viewBox="-200 -110 400 220" aria-hidden="true" data-ejemplo="relacion"></svg>
+          <h3>3 · Coinciden o se contradicen</h3>
+          <p>Si las dos mitades tienen el mismo color dominante, la calle <strong>coincide</strong>. Si una es naranja y la otra azul, <strong>se contradice</strong>.</p>
+        </li>
+      </ol>
+      <footer class="dialogo__pie">
+        <button class="boton boton--texto boton--chico" type="button" data-camino="anterior">Anterior</button>
+        <span class="camino__puntos" aria-hidden="true"><i class="is-activo"></i><i></i><i></i></span>
+        <button class="boton boton--chico" type="button" data-camino="siguiente">Siguiente</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <noscript><p class="aviso">Esta visualización necesita JavaScript activado. Los datos están disponibles en <a href="assets/data/fichas.csv">fichas.csv</a>.</p></noscript>
+</body>
+</html>

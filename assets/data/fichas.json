@@ -1,0 +1,1346 @@
+{
+ "pregunta": "¿Qué coincidencias y contradicciones existen entre las percepciones de actividad urbana y seguridad en las calles portuarias?",
+ "ciudades": [
+  {
+   "id": "valparaiso",
+   "nombre": "Valparaíso",
+   "pais": "Chile",
+   "sector": "Barrio Puerto",
+   "jornadas": 6,
+   "fichas": 348,
+   "lectura": "La actividad urbana se valora de forma positiva (78,5 %) y la seguridad de forma negativa (solo 18,1 % positivas): una contradicción general."
+  },
+  {
+   "id": "buenos-aires",
+   "nombre": "Buenos Aires",
+   "pais": "Argentina",
+   "sector": "sector portuario",
+   "jornadas": 3,
+   "fichas": 75,
+   "lectura": "Ambas variables tienen predominio negativo (41,0 % y 19,4 % positivas): una coincidencia desfavorable, más marcada en seguridad."
+  }
+ ],
+ "jornadas": [
+  {
+   "id": "2026-10-27",
+   "ciudad": "valparaiso",
+   "etiqueta": "27 oct"
+  },
+  {
+   "id": "2026-11-05",
+   "ciudad": "valparaiso",
+   "etiqueta": "5 nov"
+  },
+  {
+   "id": "2026-11-06",
+   "ciudad": "valparaiso",
+   "etiqueta": "6 nov"
+  },
+  {
+   "id": "2026-11-08",
+   "ciudad": "valparaiso",
+   "etiqueta": "8 nov"
+  },
+  {
+   "id": "2026-11-13",
+   "ciudad": "valparaiso",
+   "etiqueta": "13 nov"
+  },
+  {
+   "id": "2026-11-15",
+   "ciudad": "valparaiso",
+   "etiqueta": "15 nov"
+  },
+  {
+   "id": "2026-11-19",
+   "ciudad": "buenos-aires",
+   "etiqueta": "19 nov"
+  },
+  {
+   "id": "2026-11-20",
+   "ciudad": "buenos-aires",
+   "etiqueta": "20 nov"
+  },
+  {
+   "id": "2026-11-21",
+   "ciudad": "buenos-aires",
+   "etiqueta": "21 nov"
+  }
+ ],
+ "calles": [
+  {
+   "id": "serrano",
+   "ciudad": "valparaiso",
+   "nombre": "Serrano",
+   "nombreCompleto": "Serrano",
+   "relacion": "Contradicción",
+   "tipo": "contradicen",
+   "descripcion": "Es la contradicción más voluminosa: 96 fichas positivas y 1 negativa en actividad urbana, frente a 17 positivas y 31 negativas en seguridad. La actividad es valorada muy favorablemente, pero esa valoración no se acompaña de una tendencia positiva equivalente en seguridad.",
+   "totales": {
+    "actividadPositiva": 96,
+    "actividadNegativa": 1,
+    "seguridadPositiva": 17,
+    "seguridadNegativa": 31
+   }
+  },
+  {
+   "id": "cochrane",
+   "ciudad": "valparaiso",
+   "nombre": "Cochrane",
+   "nombreCompleto": "Cochrane",
+   "relacion": "Contradicción",
+   "tipo": "contradicen",
+   "descripcion": "Actividad urbana con balance +11 (13 positivas y 2 negativas) y seguridad con balance −40 (3 positivas y 43 negativas). Aunque el volumen de actividad es menor que en Serrano, la oposición entre variables es marcada.",
+   "totales": {
+    "actividadPositiva": 13,
+    "actividadNegativa": 2,
+    "seguridadPositiva": 3,
+    "seguridadNegativa": 43
+   }
+  },
+  {
+   "id": "blanco",
+   "ciudad": "valparaiso",
+   "nombre": "Blanco",
+   "nombreCompleto": "Blanco",
+   "relacion": "Coincidencia desfavorable",
+   "tipo": "coinciden",
+   "descripcion": "Actividad urbana −5 (2 positivas y 7 negativas) y seguridad −55 (1 positiva y 56 negativas). La lectura de actividad debe matizarse: reúne solo 9 fichas, frente a 57 de seguridad.",
+   "totales": {
+    "actividadPositiva": 2,
+    "actividadNegativa": 7,
+    "seguridadPositiva": 1,
+    "seguridadNegativa": 56
+   }
+  },
+  {
+   "id": "errazuriz",
+   "ciudad": "valparaiso",
+   "nombre": "Errázuriz",
+   "nombreCompleto": "Errázuriz",
+   "relacion": "Coincidencia desfavorable",
+   "tipo": "coinciden",
+   "descripcion": "Actividad urbana −16 (6 positivas y 22 negativas) y seguridad −18 (15 positivas y 33 negativas). Ambas variables muestran predominio negativo, aunque la proporción positiva de seguridad (31,3 %) es mayor que la de actividad (21,4 %).",
+   "totales": {
+    "actividadPositiva": 6,
+    "actividadNegativa": 22,
+    "seguridadPositiva": 15,
+    "seguridadNegativa": 33
+   }
+  },
+  {
+   "id": "paseo-colon",
+   "ciudad": "buenos-aires",
+   "nombre": "Paseo Colón",
+   "nombreCompleto": "Avenida Paseo Colón",
+   "relacion": "Coincidencia desfavorable",
+   "tipo": "coinciden",
+   "descripcion": "Actividad urbana −2 (7 positivas y 9 negativas) y seguridad −5 (1 positiva y 6 negativas): ambas variables con predominio negativo.",
+   "totales": {
+    "actividadPositiva": 7,
+    "actividadNegativa": 9,
+    "seguridadPositiva": 1,
+    "seguridadNegativa": 6
+   }
+  },
+  {
+   "id": "azopardo",
+   "ciudad": "buenos-aires",
+   "nombre": "Azopardo",
+   "nombreCompleto": "Azopardo",
+   "relacion": "Contradicción",
+   "tipo": "contradicen",
+   "descripcion": "Actividad urbana +5 (6 positivas y 1 negativa) y seguridad −10 (1 positiva y 11 negativas). Es la calle donde la actividad es percibida más favorablemente en Buenos Aires, sin que esa tendencia se replique en seguridad.",
+   "totales": {
+    "actividadPositiva": 6,
+    "actividadNegativa": 1,
+    "seguridadPositiva": 1,
+    "seguridadNegativa": 11
+   }
+  },
+  {
+   "id": "huergo",
+   "ciudad": "buenos-aires",
+   "nombre": "Ingeniero Huergo",
+   "nombreCompleto": "Avenida Ingeniero Huergo",
+   "relacion": "Coincidencia desfavorable",
+   "tipo": "coinciden",
+   "descripcion": "Actividad urbana −6 (0 positivas y 6 negativas) y seguridad −5 (2 positivas y 7 negativas). No registra ninguna ficha positiva de actividad urbana.",
+   "totales": {
+    "actividadPositiva": 0,
+    "actividadNegativa": 6,
+    "seguridadPositiva": 2,
+    "seguridadNegativa": 7
+   }
+  },
+  {
+   "id": "alicia-moreau",
+   "ciudad": "buenos-aires",
+   "nombre": "Alicia Moreau de Justo",
+   "nombreCompleto": "Avenida Alicia Moreau de Justo",
+   "relacion": "Coincidencia desfavorable",
+   "tipo": "coinciden",
+   "descripcion": "Actividad urbana −4 (3 positivas y 7 negativas) y seguridad −2 (3 positivas y 5 negativas). Balances cercanos a cero: una lectura débil por el bajo número de fichas.",
+   "totales": {
+    "actividadPositiva": 3,
+    "actividadNegativa": 7,
+    "seguridadPositiva": 3,
+    "seguridadNegativa": 5
+   }
+  }
+ ],
+ "registros": [
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 6
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 10
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 5
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 10
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 5
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-10-27",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 10
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 17
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 6
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 6
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 10
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-05",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 20
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 6
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 6
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 11
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 5
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-06",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 11
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 9
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 9
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 13
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-08",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 7
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 17
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 5
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 7
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 9
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-13",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 25
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "serrano",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "serrano",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 4
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "cochrane",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "cochrane",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 5
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "blanco",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "blanco",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 8
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "errazuriz",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "valparaiso",
+   "jornada": "2026-11-15",
+   "calle": "errazuriz",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 4
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 6
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 6
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 5
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-19",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 4
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-20",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "paseo-colon",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "paseo-colon",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "azopardo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "azopardo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "huergo",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "huergo",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 1
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "positiva",
+   "fichas": 2
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "alicia-moreau",
+   "variable": "actividad",
+   "valoracion": "negativa",
+   "fichas": 0
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "positiva",
+   "fichas": 3
+  },
+  {
+   "ciudad": "buenos-aires",
+   "jornada": "2026-11-21",
+   "calle": "alicia-moreau",
+   "variable": "seguridad",
+   "valoracion": "negativa",
+   "fichas": 1
+  }
+ ]
+}

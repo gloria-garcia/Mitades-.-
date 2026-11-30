@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acerca · Mitades</title>
+  <meta name="description" content="Propósito, datos, proceso de diseño y fuentes de Mitades: de un tablero de fichas en Valparaíso y Buenos Aires a una visualización sobre actividad urbana y seguridad.">
+  <meta property="og:title" content="Acerca · Mitades">
+  <meta property="og:description" content="Propósito, datos y proceso de diseño de la visualización Mitades.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="javascript/script.js" defer></script>
+</head>
+<body class="pagina-about">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html" aria-label="Mitades, inicio">
+      <svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg>
+      <span class="marca__nombre">Mitades</span>
+      <span class="marca__bajada">Actividad y seguridad en dos barrios puerto</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html#portada">Portada</a></li>
+        <li><a href="index.html#calles">Visualización</a></li>
+        <li><a href="about.html" aria-current="page">Acerca</a></li>
+        <li><a href="#fuentes">Fuentes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about-portada" aria-labelledby="titulo-about">
+    <div class="about-portada__esfera" aria-hidden="true">
+      <svg id="esfera-about" viewBox="-300 -300 600 600"></svg>
+    </div>
+    <div class="about-portada__texto">
+      <h1 id="titulo-about">Acerca del proyecto</h1>
+      <p>Mitades separa dos percepciones del levantamiento del Grupo 1 —actividad urbana y seguridad— para mostrar dónde coinciden y dónde se contradicen al elegir una calle en dos barrios puerto: Valparaíso y Buenos Aires.</p>
+    </div>
+  </section>
+
+  <div class="about" id="contenido">
+    <aside class="indice" aria-label="En esta página">
+      <p class="antetitulo">En esta página</p>
+      <ol>
+        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#plantillas">Plantillas</a></li>
+        <li><a href="#interaccion">Interacción</a></li>
+        <li><a href="#desarrollo">Desarrollo</a></li>
+        <li><a href="#fuentes">Fuentes</a></li>
+      </ol>
+      <a class="boton boton--borde boton--chico" href="index.html#calles">Ver visualización</a>
+    </aside>
+
+    <main class="about__contenido">
+
+      <section id="proyecto" class="bloque" aria-labelledby="t-proyecto">
+        <p class="antetitulo">01 · Proyecto</p>
+        <h2 id="t-proyecto">Qué es Mitades</h2>
+        <p>Mitades es una visualización personal construida desde el levantamiento de datos del Grupo 1 en el Barrio Puerto de Valparaíso y el sector portuario de Buenos Aires. De las cuatro variables del instrumento grupal, separa la actividad urbana y la seguridad para reconocer cuándo empujan en la misma dirección y cuándo se oponen al momento de elegir una calle.</p>
+        <div class="destacado">
+          <p class="antetitulo">Pregunta base</p>
+          <p class="destacado__pregunta">¿Qué coincidencias y contradicciones existen entre las percepciones de actividad urbana y seguridad en las calles portuarias?</p>
+          <dl class="definiciones">
+            <div><dt>Coincidencias</dt><dd>cuando ambas variables presentan valoraciones similares, ya sean positivas o negativas.</dd></div>
+            <div><dt>Contradicciones</dt><dd>cuando una variable presenta valoraciones positivas y la otra negativas.</dd></div>
+          </dl>
+          <div class="forma-breve">
+            <svg data-mini="forma" viewBox="-40 -40 80 80" aria-hidden="true"></svg>
+            <p><strong>La forma.</strong> Cada calle es una esfera partida: la mitad izquierda es la actividad urbana y la derecha la seguridad. El color es la valoración —naranja positiva, azul negativa— y el área, la cantidad de fichas. Si ambas mitades comparten color dominante, coinciden; si no, se contradicen.</p>
+          </div>
+        </div>
+        <h3>Preguntas orientadoras</h3>
+        <ol class="lista-numerada">
+          <li>¿La actividad urbana favorable coincide con una percepción de mayor seguridad?</li>
+          <li>¿Puede una calle ser valorada positivamente por su actividad, pero negativamente por su seguridad?</li>
+          <li>¿Existen calles donde la actividad urbana no parece compensar la percepción de inseguridad?</li>
+          <li>¿Se repite este comportamiento en Buenos Aires?</li>
+        </ol>
+        <h3>Objetivos</h3>
+        <ul class="tarjetas">
+          <li><strong>Identificar coincidencias</strong><span>Calles donde ambas variables tienden en la misma dirección.</span></li>
+          <li><strong>Identificar contradicciones</strong><span>Calles donde una es positiva y la otra negativa.</span></li>
+          <li><strong>Comparar territorios</strong><span>Ver si el patrón de Valparaíso se repite en Buenos Aires.</span></li>
+          <li><strong>Visualizar las relaciones</strong><span>Un lenguaje gráfico que las haga reconocibles de inmediato.</span></li>
+        </ul>
+      </section>
+
+      <section id="datos" class="bloque" aria-labelledby="t-datos">
+        <p class="antetitulo">02 · Datos</p>
+        <h2 id="t-datos">De dónde vienen los datos</h2>
+        <p>Los datos provienen del instrumento físico del Grupo 1: un tablero donde cada persona, como peatón, deposita fichas en la calle que prefiere recorrer o evitar entre Plaza Sotomayor y Plaza Echaurren. Cada ficha indica la razón de su decisión con una de cuatro variables.</p>
+        <div class="dos-columnas">
+          <figure class="marco-imagen marco-imagen--contener" data-placeholder="Tablero del instrumento">
+            <img src="assets/img/proceso/tablero-02.jpg" alt="Tablero del instrumento: una persona deposita una ficha sobre las calles de Buenos Aires, con las ranuras positiva y negativa y la leyenda de las cuatro variables." loading="lazy">
+            <figcaption>El tablero: cada calle tiene una ranura positiva y una negativa, y cada ficha un color por variable.</figcaption>
+          </figure>
+          <div>
+            <h3>Variables del tablero</h3>
+            <ul class="variables">
+              <li class="is-elegida"><i style="--c:#D9443A"></i>Actividad urbana <span>seleccionada</span></li>
+              <li class="is-elegida"><i style="--c:#2F6FE0"></i>Seguridad <span>seleccionada</span></li>
+              <li><i style="--c:#F1C232"></i>Luminosidad</li>
+              <li><i style="--c:#2E9D5B"></i>Transitabilidad</li>
+            </ul>
+            <p class="nota">En el tablero, rojo y azul nombran variables. En la web el color cambia de significado: naranja es una ficha positiva y azul una negativa, y la posición (mitad izquierda o derecha) indica la variable.</p>
+          </div>
+        </div>
+        <h3>Cómo se trabajaron</h3>
+        <ol class="lista-numerada">
+          <li>Se registraron seis jornadas en Valparaíso (27 de octubre; 5, 6, 8, 13 y 15 de noviembre de 2026) y tres en Buenos Aires (19, 20 y 21 de noviembre de 2026).</li>
+          <li>Se aislaron las fichas de actividad urbana y seguridad: 423 en total, 348 de Valparaíso y 75 de Buenos Aires.</li>
+          <li>Se calculó el balance de cada variable por calle (positivas menos negativas) y el porcentaje positivo dentro de cada variable. Entre ciudades se comparan proporciones y balances, no totales.</li>
+          <li>Se clasificó cada calle como coincidencia o contradicción según el signo de ambos balances.</li>
+          <li>Se guardó una fila por ficha en <a href="assets/data/fichas.csv">fichas.csv</a> y el resumen por calle en <a href="assets/data/fichas.json">fichas.json</a>.</li>
+        </ol>
+        <h3>El panorama general</h3>
+        <p>Antes de mirar cada calle, la proporción de fichas positivas por variable en cada ciudad. Se compara en porcentajes porque Valparaíso reúne 348 fichas en seis jornadas y Buenos Aires 75 en tres.</p>
+        <div class="general" id="vis-general"></div>
+        <h3>Los datos en forma de bloques</h3>
+        <p>Cada fila es una variable y cada columna una calle. Desde la línea central, las fichas negativas crecen hacia la izquierda y las positivas hacia la derecha; la última fila compara ambas: <strong>=</strong> cuando domina la misma valoración, <strong>≠</strong> cuando dominan valoraciones opuestas.</p>
+        <div class="chips" role="group" aria-label="Cambiar vista de los datos">
+          <button class="chip" type="button" data-vista="bloques" aria-pressed="true">Bloques</button>
+          <button class="chip" type="button" data-vista="tabla" aria-pressed="false">Tabla</button>
+        </div>
+        <p class="clave-bloques"><span><i class="punto punto--neg"></i>negativas hacia la izquierda</span><span><i class="punto punto--pos"></i>positivas hacia la derecha</span><span>cada ciudad con su propia escala</span></p>
+        <div id="vis-bloques" class="bloques"></div>
+        <div class="tabla-envoltorio" id="tabla-envoltorio" hidden>
+          <table class="tabla">
+            <caption>Fichas por calle y variable, todas las jornadas sumadas</caption>
+            <thead>
+              <tr><th scope="col">Ciudad</th><th scope="col">Calle</th><th scope="col">Actividad +</th><th scope="col">Actividad −</th><th scope="col">Actividad + %</th><th scope="col">Seguridad +</th><th scope="col">Seguridad −</th><th scope="col">Seguridad + %</th><th scope="col">Balance actividad</th><th scope="col">Balance seguridad</th><th scope="col">Relación</th></tr>
+            </thead>
+            <tbody id="tabla-cuerpo"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="proceso" class="bloque" aria-labelledby="t-proceso">
+        <p class="antetitulo">03 · Proceso de diseño</p>
+        <h2 id="t-proceso">Del tablero de fichas a la esfera partida</h2>
+        <p>De un tablero en la calle a una esfera partida: cada etapa dejó una decisión que se ve en la visualización.</p>
+        <div class="acordeon">
+          <details>
+            <summary><span>01</span> Levantamiento <em>grupal</em></summary>
+            <p>El instrumento del Grupo 1 es un tablero de 40 × 80 cm, inclinado a una altura cómoda, que dibuja de forma simplificada las calles entre Plaza Sotomayor y Plaza Echaurren. Cada calle tiene dos franjas paralelas: una para la valoración positiva y otra para la negativa. Las personas depositan fichas de acrílico transparente con un color y un pictograma por variable: azul seguridad, amarillo luminosidad, verde transitabilidad y rojo actividad urbana.</p>
+            <p>Cada ficha relaciona tres datos: <strong>calle, valoración y variable</strong>. La pregunta grupal: «Como peatón, ¿qué calle prefieres recorrer y cuál evitar?».</p>
+            <ul class="momentos-instrumento">
+              <li style="--c: var(--neg)"><strong>01 · Descubrir y decidir</strong><span>Una tapa deslizante oculta las respuestas anteriores; la persona elige su ficha sin influencia.</span></li>
+              <li style="--c: var(--mezcla)"><strong>02 · Revelar</strong><span>Se retira la tapa y aparecen las fichas de todos: la decisión propia frente al resultado colectivo.</span></li>
+              <li style="--c: var(--pos)"><strong>03 · Observar</strong><span>El tablero se gira y, a través de un acrílico texturado, las fichas se leen como una imagen caleidoscópica.</span></li>
+            </ul>
+            <figure class="marco-imagen marco-imagen--contener" data-placeholder="Tablero con fichas">
+              <img src="assets/img/proceso/tablero-01.jpg" alt="Vista del tablero con las fichas acumuladas en las cuatro calles y su reflejo en la superficie." loading="lazy">
+              <figcaption>Las fichas acumuladas: el resultado colectivo se vuelve visible en el propio tablero.</figcaption>
+            </figure>
+            <p>Un código QR conecta el tablero con el registro digital de las jornadas: <a href="https://flopimentelf.github.io/Tramas-de-elecci-n/" target="_blank" rel="noopener">Tramas de elección</a>.</p>
+          </details>
+          <details open>
+            <summary><span>02</span> Sistematización <em>individual</em></summary>
+            <p>De las cuatro variables del tablero se tomaron solo dos. Así se separó el conteo:</p>
+            <ol class="flujo">
+              <li><strong>Cada ficha</strong><span>se registra con su calle, su valoración y su variable.</span></li>
+              <li><strong>Solo dos variables</strong><span>se apartan actividad urbana (rojo) y seguridad (azul).</span></li>
+              <li><strong>Por jornada</strong><span>se cuentan positivas y negativas de cada variable, calle por calle.</span></li>
+              <li><strong>Un total</strong><span>se suman las jornadas de cada ciudad: seis en Valparaíso y tres en Buenos Aires.</span></li>
+              <li><strong>Balance y porcentaje</strong><span>positivas menos negativas, y positivas sobre el total de la variable.</span></li>
+              <li><strong>Relación</strong><span>mismo signo en ambos balances: coinciden. Signos opuestos: se contradicen.</span></li>
+            </ol>
+            <figure class="jornadas">
+              <svg id="vis-jornadas" viewBox="0 0 960 450" role="img" aria-label="Fichas de actividad urbana (A) y seguridad (S) por jornada en Valparaíso y Buenos Aires, positivas sobre la línea y negativas bajo ella."></svg>
+              <figcaption>Fichas por jornada: A es actividad urbana y S seguridad; sobre la línea las positivas, bajo la línea las negativas. En Valparaíso la dirección se mantiene en las seis jornadas: actividad positiva y seguridad negativa.</figcaption>
+            </figure>
+          </details>
+          <details>
+            <summary><span>03</span> Pregunta <em>individual</em></summary>
+            <p>La pregunta nace de reconocer que la presencia de personas, comercio y movimiento puede hacer preferible una calle sin que eso coincida con sentirse seguro en ella. Con todas las jornadas sumadas, Valparaíso confirma la tensión: actividad urbana +85 y seguridad −127. Buenos Aires agrega el contraste: ambas variables negativas, −7 y −22.</p>
+          </details>
+          <details>
+            <summary><span>04</span> Codificación <em>decisión</em></summary>
+            <div class="tabla-envoltorio">
+              <table class="tabla tabla--simple">
+                <thead><tr><th scope="col">Dato</th><th scope="col">Forma</th><th scope="col">Por qué</th></tr></thead>
+                <tbody>
+                  <tr><td>Calle</td><td>Esfera partida</td><td>Habla de la decisión, no del trazado.</td></tr>
+                  <tr><td>Variable</td><td>Mitad izquierda / derecha</td><td>Actividad y seguridad cara a cara.</td></tr>
+                  <tr><td>Ficha</td><td>Cuadrado</td><td>Cada respuesta es visible antes de sumarse.</td></tr>
+                  <tr><td>Cantidad</td><td>Área de la mitad</td><td>Las respuestas se leen como conjunto.</td></tr>
+                  <tr><td>Valoración</td><td>Naranja + / azul −</td><td>El color nombra la decisión, no la variable.</td></tr>
+                  <tr><td>Calles de un puerto</td><td>Capas de una cápsula</td><td>Una dentro de otra, de la que tiene más fichas a la que tiene menos.</td></tr>
+                  <tr><td>Ciudad</td><td>Mitad del mosaico</td><td>Cada puerto ocupa el mismo espacio: se comparan proporciones.</td></tr>
+                  <tr><td>Relación</td><td>Mismo o distinto color dominante</td><td>La contradicción se ve antes de leerse.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+          <details>
+            <summary><span>05</span> Iteraciones <em>correcciones</em></summary>
+            <ol class="iteraciones">
+              <li><strong>Plantillas en Illustrator</strong><span>Los momentos de la visualización se dibujan primero como plantillas para la portada, la visualización y Acerca.</span></li>
+              <li><strong>Primer prototipo en código</strong><span>Mitades, fichas, bloques, puertos y respuesta como momentos sucesivos.</span></li>
+              <li><strong>La cápsula como centro</strong><span>Las calles se anidan como una matrioshka y la vista general pasa a ser el momento principal.</span></li>
+              <li><strong>Buenos Aires y datos actualizados</strong><span>Seis jornadas en Valparaíso y tres en Buenos Aires; el mosaico se completa con datos reales.</span></li>
+              <li><strong>Tiempos en manos de quien mira</strong><span>Cada animación tiene botón, línea de avance y velocidad; leyenda lateral y mitades y fichas en una sola vista.</span></li>
+            </ol>
+          </details>
+          <details>
+            <summary><span>06</span> Desarrollo <em>técnico</em></summary>
+            <p>Plantillas en Illustrator, prototipo de interacciones y desarrollo en HTML, CSS y JavaScript publicado en GitHub.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="plantillas" class="bloque" aria-labelledby="t-plantillas">
+        <p class="antetitulo">04 · Plantillas</p>
+        <h2 id="t-plantillas">Versiones anteriores</h2>
+        <p>Plantillas de Illustrator previas a esta versión. Las correcciones llevaron a simplificar la simbología, dar más peso a las animaciones y liberar la comparación entre puertos del marco que los encerraba.</p>
+        <p class="tarjeta__acciones"><a class="boton boton--borde boton--chico" href="assets/docs/plantillas-mitades.pdf" download>Descargar plantillas en PDF</a></p>
+        <ul class="galeria" id="galeria-plantillas">
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-01.jpg"><img src="assets/img/plantillas/plantilla-01.jpg" alt="Plantilla anterior: portada." loading="lazy"><figcaption>Portada</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-02.jpg"><img src="assets/img/plantillas/plantilla-02.jpg" alt="Plantilla anterior: panel cómo leer." loading="lazy"><figcaption>Cómo leer</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-03.jpg"><img src="assets/img/plantillas/plantilla-03.jpg" alt="Plantilla anterior: vista general de las calles." loading="lazy"><figcaption>Calles</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-04.jpg"><img src="assets/img/plantillas/plantilla-04.jpg" alt="Plantilla anterior: foco en una calle." loading="lazy"><figcaption>Foco en una calle</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-05.jpg"><img src="assets/img/plantillas/plantilla-05.jpg" alt="Plantilla anterior: vista fichas." loading="lazy"><figcaption>Fichas</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-06.jpg"><img src="assets/img/plantillas/plantilla-06.jpg" alt="Plantilla anterior: transición de fichas a esferas." loading="lazy"><figcaption>Conjunto</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-07.jpg"><img src="assets/img/plantillas/plantilla-07.jpg" alt="Plantilla anterior: vista bloques." loading="lazy"><figcaption>Bloques</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-08.jpg"><img src="assets/img/plantillas/plantilla-08.jpg" alt="Plantilla anterior: filtro por jornada." loading="lazy"><figcaption>Jornadas</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-09.jpg"><img src="assets/img/plantillas/plantilla-09.jpg" alt="Plantilla anterior: comparación entre puertos dentro de un cubo." loading="lazy"><figcaption>Puertos</figcaption></figure></button></li>
+          <li><button type="button" class="galeria__boton"><figure class="marco-imagen" data-placeholder="plantilla-10.jpg"><img src="assets/img/plantillas/plantilla-10.jpg" alt="Plantilla anterior: lectura en cuadrantes." loading="lazy"><figcaption>Lectura</figcaption></figure></button></li>
+        </ul>
+      </section>
+
+      <section id="interaccion" class="bloque" aria-labelledby="t-interaccion">
+        <p class="antetitulo">05 · Interacción</p>
+        <h2 id="t-interaccion">Tiempos y gestos</h2>
+        <p>Cada animación tiene una duración pensada para que el cambio se entienda, y quien mira la controla: puede reproducirla, pausarla, arrastrar la línea de avance o cambiar la velocidad (0,5×, 1× o 2×).</p>
+        <div class="tabla-envoltorio">
+          <table class="tabla tabla--simple">
+            <thead><tr><th scope="col">Momento</th><th scope="col">Gesto</th><th scope="col">Animación</th><th scope="col">Tiempo a 1×</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Portada</th><td>Cargar</td><td>Las fichas convergen, el anillo se dibuja, Valparaíso entra desde los lados, se abre apenas y deja salir a Buenos Aires; luego respira</td><td>4,8 s · respiración de 3,6 s</td></tr>
+              <tr><th scope="row">Vista general</th><td>Elegir puerto, botón, línea de avance o velocidad</td><td>Matrioshka: cada capa se separa y desde dentro aparece la siguiente; la cápsula se estira con ellas</td><td>2,2 s · cierre 1,3× más rápido</td></tr>
+              <tr><th scope="row">Vista general</th><td>Cursor o clic en una calle</td><td>Sus dos mitades se juntan al centro y las demás se apagan; con clic, su ficha sale desde la misma calle (si la cápsula está cerrada, se abre en un instante)</td><td>0,4 s · 0,55 s · 0,7 s</td></tr>
+              <tr><th scope="row">Vista general</th><td>«Recorrer las cuatro»</td><td>Pasa por cada calle</td><td>3,6 s por calle</td></tr>
+              <tr><th scope="row">Leyenda</th><td>Pestaña con la forma del logo</td><td>Se despliega a un costado</td><td>0,4 s</td></tr>
+              <tr><th scope="row">De la mitad a la ficha</th><td>Botón, línea de avance o velocidad</td><td>Las mitades se abren, se desarman del centro al borde y cada ficha viaja girando a su lugar</td><td>4,8 s · vuelta 1,5× más rápida</td></tr>
+              <tr><th scope="row">Puertos</th><td>Botón, línea de avance o velocidad</td><td>Los cuadros viajan desde cada calle y las capas suben de afuera hacia adentro con un destello</td><td>3,4 s · 0,34 s entre capas</td></tr>
+              <tr><th scope="row">Puertos</th><td>«Ver plano» / cursor sobre una calle</td><td>Las capas bajan o suben; el anillo se eleva y se lee su porcentaje</td><td>0,8 s · 0,4 s</td></tr>
+              <tr><th scope="row">Respuesta</th><td>Llegar / cursor o clic en A, B, C, D</td><td>Valparaíso se ubica primero y Buenos Aires después; la zona elegida brilla y sus calles crecen</td><td>1,2 s · 1,3 s de espera · 0,4 s</td></tr>
+              <tr><th scope="row">Cómo leer</th><td>Botón opcional</td><td>Camino de tres pasos</td><td>0,4 s</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="desarrollo" class="bloque" aria-labelledby="t-desarrollo">
+        <p class="antetitulo">06 · Desarrollo</p>
+        <h2 id="t-desarrollo">Cómo está construido</h2>
+        <div class="dos-columnas">
+          <pre class="arbol" aria-label="Estructura de archivos"><code>proyecto/
+├── index.html     portada y visualización
+├── about.html     proyecto, proceso y fuentes
+├── style.css      estilos compartidos
+├── javascript/
+│   └── script.js  interacciones compartidas
+└── assets/
+    ├── img/       imágenes y plantillas
+    └── data/      fichas.csv · fichas.json</code></pre>
+          <div>
+            <p>HTML semántico, CSS con variables y diseño desde móvil, y JavaScript sin librerías que lee los datos desde <code>assets/data</code> y dibuja cada vista en SVG.</p>
+            <p>La IA se usó como apoyo técnico; las decisiones de diseño, codificación e interacción son propias.</p>
+            <p><a class="boton boton--chico" href="https://github.com/" target="_blank" rel="noopener">Código en GitHub</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="fuentes" class="bloque" aria-labelledby="t-fuentes">
+        <p class="antetitulo">07 · Fuentes</p>
+        <h2 id="t-fuentes">De dónde viene cada dato</h2>
+        <div class="fuentes__grilla">
+          <ol class="lista-fuentes">
+            <li>Fichas del instrumento «Tramas de elección»: Valparaíso, Barrio Puerto, 27 de octubre y 5, 6, 8, 13 y 15 de noviembre de 2026 (348 fichas); Buenos Aires, sector portuario, 19, 20 y 21 de noviembre de 2026 (75 fichas).</li>
+            <li>Registro y resultados del Grupo 1: <a href="https://flopimentelf.github.io/Tramas-de-elecci-n/" target="_blank" rel="noopener">Tramas de elección</a>.</li>
+            <li>Wiki del proyecto grupal: <a href="https://wiki.ead.pucv.cl/Proyecto_de_Visualizaci%C3%B3n_-_Grupo_1" target="_blank" rel="noopener">Proyecto de Visualización · Grupo 1</a>.</li>
+            <li>Wiki del proyecto personal: <a href="https://wiki.ead.pucv.cl/Visualizaci%C3%B3n_de_Datos_Interactiva_TDS_2026_-_Gloria_Garc%C3%ADa" target="_blank" rel="noopener" id="wiki-personal">Visualización de Datos Interactiva TDS 2026 · Gloria García</a>.</li>
+            <li>Munzner, T. <cite>Visualization Analysis and Design</cite>.</li>
+            <li>Tufte, E. <cite>Truth Matters: Evidence and Conclusions</cite>.</li>
+            <li>Wickham, H. et al. <cite>R for Data Science</cite>, 2.ª ed.</li>
+          </ol>
+          <div class="tarjeta">
+            <h3>Datos abiertos</h3>
+            <p>Una fila por ficha: país, ciudad, fecha, calle, variable y valoración. El JSON incluye además los totales por calle y la relación de cada una.</p>
+            <p class="tarjeta__acciones">
+              <a class="boton boton--chico" href="assets/data/fichas.csv" download>Descargar CSV</a>
+              <a class="boton boton--borde boton--chico" href="assets/data/fichas.json" download>Descargar JSON</a>
+            </p>
+            <p class="nota">Las fichas son percepciones registradas, no personas ni mediciones objetivas: la lectura es colectiva y a escala de calle.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="pie">
+    <p class="pie__marca"><svg class="marca__icono" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4a12 12 0 0 0 0 24z"/><path d="M17 4a12 12 0 0 1 0 24z"/></svg> Mitades · <a href="https://wiki.ead.pucv.cl/Taller_de_Dise%C3%B1o_de_Servicios_2026#Visualizaci%C3%B3n_de_Datos_Interactiva" target="_blank" rel="noopener">Taller de Diseño de Servicios PUCV · 2026</a></p>
+    <p><a href="index.html#calles">Volver a la visualización</a></p>
+  </footer>
+
+  <dialog id="lightbox" class="dialogo dialogo--imagen" aria-label="Imagen ampliada">
+    <div class="dialogo__caja">
+      <button class="boton-cruz dialogo__cerrar" type="button" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+      <figure class="lightbox__figura">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-texto"></figcaption>
+      </figure>
+      <div class="lightbox__nav">
+        <button class="boton boton--borde boton--chico" type="button" data-lightbox="anterior">Anterior</button>
+        <span id="lightbox-cuenta"></span>
+        <button class="boton boton--borde boton--chico" type="button" data-lightbox="siguiente">Siguiente</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

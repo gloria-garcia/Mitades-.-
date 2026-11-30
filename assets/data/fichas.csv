@@ -1,0 +1,424 @@
+ficha,pais,ciudad,fecha,calle,variable,valoracion
+1,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+2,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+3,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+4,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+5,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+6,Chile,Valparaíso,2026-10-27,Serrano,actividad,positiva
+7,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+8,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+9,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+10,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+11,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+12,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+13,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+14,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+15,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+16,Chile,Valparaíso,2026-10-27,Serrano,seguridad,positiva
+17,Chile,Valparaíso,2026-10-27,Serrano,seguridad,negativa
+18,Chile,Valparaíso,2026-10-27,Serrano,seguridad,negativa
+19,Chile,Valparaíso,2026-10-27,Cochrane,actividad,positiva
+20,Chile,Valparaíso,2026-10-27,Cochrane,actividad,positiva
+21,Chile,Valparaíso,2026-10-27,Cochrane,actividad,positiva
+22,Chile,Valparaíso,2026-10-27,Cochrane,actividad,positiva
+23,Chile,Valparaíso,2026-10-27,Cochrane,actividad,positiva
+24,Chile,Valparaíso,2026-10-27,Cochrane,actividad,negativa
+25,Chile,Valparaíso,2026-10-27,Cochrane,actividad,negativa
+26,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+27,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+28,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+29,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+30,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+31,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+32,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+33,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+34,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+35,Chile,Valparaíso,2026-10-27,Cochrane,seguridad,negativa
+36,Chile,Valparaíso,2026-10-27,Blanco,actividad,negativa
+37,Chile,Valparaíso,2026-10-27,Blanco,actividad,negativa
+38,Chile,Valparaíso,2026-10-27,Blanco,actividad,negativa
+39,Chile,Valparaíso,2026-10-27,Blanco,seguridad,negativa
+40,Chile,Valparaíso,2026-10-27,Blanco,seguridad,negativa
+41,Chile,Valparaíso,2026-10-27,Blanco,seguridad,negativa
+42,Chile,Valparaíso,2026-10-27,Blanco,seguridad,negativa
+43,Chile,Valparaíso,2026-10-27,Blanco,seguridad,negativa
+44,Chile,Valparaíso,2026-10-27,Errázuriz,actividad,negativa
+45,Chile,Valparaíso,2026-10-27,Errázuriz,actividad,negativa
+46,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+47,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+48,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+49,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+50,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+51,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+52,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+53,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+54,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+55,Chile,Valparaíso,2026-10-27,Errázuriz,seguridad,negativa
+56,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+57,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+58,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+59,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+60,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+61,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+62,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+63,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+64,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+65,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+66,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+67,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+68,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+69,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+70,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+71,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+72,Chile,Valparaíso,2026-11-05,Serrano,actividad,positiva
+73,Chile,Valparaíso,2026-11-05,Serrano,seguridad,positiva
+74,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+75,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+76,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+77,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+78,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+79,Chile,Valparaíso,2026-11-05,Serrano,seguridad,negativa
+80,Chile,Valparaíso,2026-11-05,Cochrane,actividad,positiva
+81,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,positiva
+82,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+83,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+84,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+85,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+86,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+87,Chile,Valparaíso,2026-11-05,Cochrane,seguridad,negativa
+88,Chile,Valparaíso,2026-11-05,Blanco,actividad,negativa
+89,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+90,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+91,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+92,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+93,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+94,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+95,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+96,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+97,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+98,Chile,Valparaíso,2026-11-05,Blanco,seguridad,negativa
+99,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,positiva
+100,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,positiva
+101,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,negativa
+102,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,negativa
+103,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,negativa
+104,Chile,Valparaíso,2026-11-05,Errázuriz,actividad,negativa
+105,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,positiva
+106,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,positiva
+107,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,positiva
+108,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,negativa
+109,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,negativa
+110,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,negativa
+111,Chile,Valparaíso,2026-11-05,Errázuriz,seguridad,negativa
+112,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+113,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+114,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+115,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+116,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+117,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+118,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+119,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+120,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+121,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+122,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+123,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+124,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+125,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+126,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+127,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+128,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+129,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+130,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+131,Chile,Valparaíso,2026-11-06,Serrano,actividad,positiva
+132,Chile,Valparaíso,2026-11-06,Serrano,actividad,negativa
+133,Chile,Valparaíso,2026-11-06,Serrano,seguridad,positiva
+134,Chile,Valparaíso,2026-11-06,Serrano,seguridad,positiva
+135,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+136,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+137,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+138,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+139,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+140,Chile,Valparaíso,2026-11-06,Serrano,seguridad,negativa
+141,Chile,Valparaíso,2026-11-06,Cochrane,actividad,positiva
+142,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,positiva
+143,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+144,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+145,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+146,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+147,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+148,Chile,Valparaíso,2026-11-06,Cochrane,seguridad,negativa
+149,Chile,Valparaíso,2026-11-06,Blanco,actividad,negativa
+150,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+151,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+152,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+153,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+154,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+155,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+156,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+157,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+158,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+159,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+160,Chile,Valparaíso,2026-11-06,Blanco,seguridad,negativa
+161,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,positiva
+162,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,negativa
+163,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,negativa
+164,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,negativa
+165,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,negativa
+166,Chile,Valparaíso,2026-11-06,Errázuriz,actividad,negativa
+167,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,positiva
+168,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,positiva
+169,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,positiva
+170,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,positiva
+171,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,negativa
+172,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,negativa
+173,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,negativa
+174,Chile,Valparaíso,2026-11-06,Errázuriz,seguridad,negativa
+175,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+176,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+177,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+178,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+179,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+180,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+181,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+182,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+183,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+184,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+185,Chile,Valparaíso,2026-11-08,Serrano,actividad,positiva
+186,Chile,Valparaíso,2026-11-08,Serrano,seguridad,positiva
+187,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+188,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+189,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+190,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+191,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+192,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+193,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+194,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+195,Chile,Valparaíso,2026-11-08,Serrano,seguridad,negativa
+196,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,positiva
+197,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+198,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+199,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+200,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+201,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+202,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+203,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+204,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+205,Chile,Valparaíso,2026-11-08,Cochrane,seguridad,negativa
+206,Chile,Valparaíso,2026-11-08,Blanco,seguridad,positiva
+207,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+208,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+209,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+210,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+211,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+212,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+213,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+214,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+215,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+216,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+217,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+218,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+219,Chile,Valparaíso,2026-11-08,Blanco,seguridad,negativa
+220,Chile,Valparaíso,2026-11-08,Errázuriz,actividad,negativa
+221,Chile,Valparaíso,2026-11-08,Errázuriz,actividad,negativa
+222,Chile,Valparaíso,2026-11-08,Errázuriz,actividad,negativa
+223,Chile,Valparaíso,2026-11-08,Errázuriz,actividad,negativa
+224,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,positiva
+225,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,positiva
+226,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,positiva
+227,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+228,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+229,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+230,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+231,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+232,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+233,Chile,Valparaíso,2026-11-08,Errázuriz,seguridad,negativa
+234,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+235,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+236,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+237,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+238,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+239,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+240,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+241,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+242,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+243,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+244,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+245,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+246,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+247,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+248,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+249,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+250,Chile,Valparaíso,2026-11-13,Serrano,actividad,positiva
+251,Chile,Valparaíso,2026-11-13,Serrano,seguridad,positiva
+252,Chile,Valparaíso,2026-11-13,Serrano,seguridad,negativa
+253,Chile,Valparaíso,2026-11-13,Serrano,seguridad,negativa
+254,Chile,Valparaíso,2026-11-13,Serrano,seguridad,negativa
+255,Chile,Valparaíso,2026-11-13,Serrano,seguridad,negativa
+256,Chile,Valparaíso,2026-11-13,Serrano,seguridad,negativa
+257,Chile,Valparaíso,2026-11-13,Cochrane,actividad,positiva
+258,Chile,Valparaíso,2026-11-13,Cochrane,actividad,positiva
+259,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+260,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+261,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+262,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+263,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+264,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+265,Chile,Valparaíso,2026-11-13,Cochrane,seguridad,negativa
+266,Chile,Valparaíso,2026-11-13,Blanco,actividad,negativa
+267,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+268,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+269,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+270,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+271,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+272,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+273,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+274,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+275,Chile,Valparaíso,2026-11-13,Blanco,seguridad,negativa
+276,Chile,Valparaíso,2026-11-13,Errázuriz,actividad,positiva
+277,Chile,Valparaíso,2026-11-13,Errázuriz,actividad,negativa
+278,Chile,Valparaíso,2026-11-13,Errázuriz,actividad,negativa
+279,Chile,Valparaíso,2026-11-13,Errázuriz,actividad,negativa
+280,Chile,Valparaíso,2026-11-13,Errázuriz,actividad,negativa
+281,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,positiva
+282,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,positiva
+283,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,positiva
+284,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,negativa
+285,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,negativa
+286,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,negativa
+287,Chile,Valparaíso,2026-11-13,Errázuriz,seguridad,negativa
+288,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+289,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+290,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+291,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+292,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+293,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+294,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+295,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+296,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+297,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+298,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+299,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+300,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+301,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+302,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+303,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+304,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+305,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+306,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+307,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+308,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+309,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+310,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+311,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+312,Chile,Valparaíso,2026-11-15,Serrano,actividad,positiva
+313,Chile,Valparaíso,2026-11-15,Serrano,seguridad,positiva
+314,Chile,Valparaíso,2026-11-15,Serrano,seguridad,positiva
+315,Chile,Valparaíso,2026-11-15,Serrano,seguridad,negativa
+316,Chile,Valparaíso,2026-11-15,Serrano,seguridad,negativa
+317,Chile,Valparaíso,2026-11-15,Serrano,seguridad,negativa
+318,Chile,Valparaíso,2026-11-15,Cochrane,actividad,positiva
+319,Chile,Valparaíso,2026-11-15,Cochrane,actividad,positiva
+320,Chile,Valparaíso,2026-11-15,Cochrane,actividad,positiva
+321,Chile,Valparaíso,2026-11-15,Cochrane,actividad,positiva
+322,Chile,Valparaíso,2026-11-15,Cochrane,seguridad,negativa
+323,Chile,Valparaíso,2026-11-15,Cochrane,seguridad,negativa
+324,Chile,Valparaíso,2026-11-15,Cochrane,seguridad,negativa
+325,Chile,Valparaíso,2026-11-15,Cochrane,seguridad,negativa
+326,Chile,Valparaíso,2026-11-15,Cochrane,seguridad,negativa
+327,Chile,Valparaíso,2026-11-15,Blanco,actividad,positiva
+328,Chile,Valparaíso,2026-11-15,Blanco,actividad,positiva
+329,Chile,Valparaíso,2026-11-15,Blanco,actividad,negativa
+330,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+331,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+332,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+333,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+334,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+335,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+336,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+337,Chile,Valparaíso,2026-11-15,Blanco,seguridad,negativa
+338,Chile,Valparaíso,2026-11-15,Errázuriz,actividad,positiva
+339,Chile,Valparaíso,2026-11-15,Errázuriz,actividad,positiva
+340,Chile,Valparaíso,2026-11-15,Errázuriz,actividad,negativa
+341,Chile,Valparaíso,2026-11-15,Errázuriz,actividad,negativa
+342,Chile,Valparaíso,2026-11-15,Errázuriz,actividad,negativa
+343,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,positiva
+344,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,positiva
+345,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,negativa
+346,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,negativa
+347,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,negativa
+348,Chile,Valparaíso,2026-11-15,Errázuriz,seguridad,negativa
+349,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,positiva
+350,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,positiva
+351,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,positiva
+352,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,positiva
+353,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,negativa
+354,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,negativa
+355,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,actividad,negativa
+356,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,seguridad,negativa
+357,Argentina,Buenos Aires,2026-11-19,Avenida Paseo Colón,seguridad,negativa
+358,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+359,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+360,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+361,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+362,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+363,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,positiva
+364,Argentina,Buenos Aires,2026-11-19,Azopardo,actividad,negativa
+365,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,positiva
+366,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+367,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+368,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+369,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+370,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+371,Argentina,Buenos Aires,2026-11-19,Azopardo,seguridad,negativa
+372,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,actividad,negativa
+373,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,positiva
+374,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,positiva
+375,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,negativa
+376,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,negativa
+377,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,negativa
+378,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,negativa
+379,Argentina,Buenos Aires,2026-11-19,Avenida Ingeniero Huergo,seguridad,negativa
+380,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,actividad,negativa
+381,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,actividad,negativa
+382,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,actividad,negativa
+383,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,actividad,negativa
+384,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,seguridad,negativa
+385,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,seguridad,negativa
+386,Argentina,Buenos Aires,2026-11-19,Avenida Alicia Moreau de Justo,seguridad,negativa
+387,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,actividad,negativa
+388,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,actividad,negativa
+389,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,actividad,negativa
+390,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,actividad,negativa
+391,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,seguridad,negativa
+392,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,seguridad,negativa
+393,Argentina,Buenos Aires,2026-11-20,Avenida Paseo Colón,seguridad,negativa
+394,Argentina,Buenos Aires,2026-11-20,Azopardo,seguridad,negativa
+395,Argentina,Buenos Aires,2026-11-20,Azopardo,seguridad,negativa
+396,Argentina,Buenos Aires,2026-11-20,Azopardo,seguridad,negativa
+397,Argentina,Buenos Aires,2026-11-20,Avenida Ingeniero Huergo,actividad,negativa
+398,Argentina,Buenos Aires,2026-11-20,Avenida Ingeniero Huergo,actividad,negativa
+399,Argentina,Buenos Aires,2026-11-20,Avenida Ingeniero Huergo,seguridad,negativa
+400,Argentina,Buenos Aires,2026-11-20,Avenida Alicia Moreau de Justo,actividad,positiva
+401,Argentina,Buenos Aires,2026-11-20,Avenida Alicia Moreau de Justo,actividad,negativa
+402,Argentina,Buenos Aires,2026-11-20,Avenida Alicia Moreau de Justo,actividad,negativa
+403,Argentina,Buenos Aires,2026-11-20,Avenida Alicia Moreau de Justo,actividad,negativa
+404,Argentina,Buenos Aires,2026-11-20,Avenida Alicia Moreau de Justo,seguridad,negativa
+405,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,actividad,positiva
+406,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,actividad,positiva
+407,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,actividad,positiva
+408,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,actividad,negativa
+409,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,actividad,negativa
+410,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,seguridad,positiva
+411,Argentina,Buenos Aires,2026-11-21,Avenida Paseo Colón,seguridad,negativa
+412,Argentina,Buenos Aires,2026-11-21,Azopardo,seguridad,negativa
+413,Argentina,Buenos Aires,2026-11-21,Azopardo,seguridad,negativa
+414,Argentina,Buenos Aires,2026-11-21,Avenida Ingeniero Huergo,actividad,negativa
+415,Argentina,Buenos Aires,2026-11-21,Avenida Ingeniero Huergo,actividad,negativa
+416,Argentina,Buenos Aires,2026-11-21,Avenida Ingeniero Huergo,actividad,negativa
+417,Argentina,Buenos Aires,2026-11-21,Avenida Ingeniero Huergo,seguridad,negativa
+418,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,actividad,positiva
+419,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,actividad,positiva
+420,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,seguridad,positiva
+421,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,seguridad,positiva
+422,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,seguridad,positiva
+423,Argentina,Buenos Aires,2026-11-21,Avenida Alicia Moreau de Justo,seguridad,negativa
