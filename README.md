@@ -64,4 +64,4 @@ HTML, CSS y JavaScript nativo. Los gráficos son SVG generados en el navegador, 
 - **Datos:** levantamiento en terreno del Grupo 1 del taller en Valparaíso y Buenos Aires.
 
 Wiki del taller: [Taller de Diseño de Servicios 2026](https://wiki.ead.pucv.cl/Taller_de_Dise%C3%B1o_de_Servicios_2026#Visualizaci%C3%B3n_de_Datos_Interactiva)
-Wiki personal: [Visualización de Datos Interactiva TDS 2026 – Glo
+Wiki personal: [Visualización de Datos Interactiva TDS 2026 – Gloria García](https://wiki.ead.pucv.cl/Visualizaci%C3%B3n_de_Datos_Interactiva_TDS_2026_-_Gloria_Garc%C3%ADa)
