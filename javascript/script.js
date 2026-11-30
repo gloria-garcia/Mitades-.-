@@ -3,6 +3,8 @@
 
   const NS = 'http://www.w3.org/2000/svg';
   const REDUCIR = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const MOVIL = window.matchMedia('(max-width: 767.98px)').matches;
+  const fs = (n, k) => (MOVIL ? Math.round(n * k * 10) / 10 : n);
 
   const COLOR = {
     tinta: '#17143A', tinta2: '#5E5A82', tinta3: '#9A96B8',
@@ -490,6 +492,7 @@
   function vistaCalles(datos) {
     const seccion = $('#calles');
     const svg = $('#vis-calles');
+    if (svg && MOVIL) svg.setAttribute('viewBox', '-600 -350 1200 620');
     if (!seccion || !svg) return;
     const ficha = $('.ficha-calle', seccion);
     const escena = $('.escena-calles', seccion);
@@ -781,7 +784,7 @@
       if (!caja || !cd) return;
       const ancho = svg.getBoundingClientRect().width || 900;
       const alto = svg.getBoundingClientRect().height || 435;
-      const px = Math.min(ancho / 1200, alto / 566);
+      const px = Math.min(ancho / 1200, alto / (MOVIL ? 620 : 566));
       const n = Math.max(1, Math.round(Math.pow(34 / K, 2)));
       const r = K * Math.sqrt(n) * px;
       caja.innerHTML = `<svg viewBox="0 0 ${r + 4} ${2 * r + 4}" width="${r + 4}" height="${2 * r + 4}" aria-hidden="true"><path d="M2 2 A${r} ${r} 0 0 1 2 ${2 * r + 2} Z" fill="rgba(255,255,255,.7)" stroke="${COLOR.tinta2}" stroke-dasharray="3 3"/></svg><span>en ${cd.ciudad.nombre}, esta mitad = ${n} ${n === 1 ? 'ficha' : 'fichas'}</span>`;
@@ -915,8 +918,8 @@
       crear('rect', { x: 0, y: 70, width: 1200, height: BASE_Y - 70, fill: 'url(#zona-pos)' }, fondo);
       crear('rect', { x: 0, y: BASE_Y, width: 1200, height: 205, fill: 'url(#zona-neg)' }, fondo);
       crear('line', { x1: 0, x2: 1200, y1: BASE_Y, y2: BASE_Y, stroke: '#fff', 'stroke-width': 3 }, fondo);
-      crear('text', { x: 8, y: 52, 'font-size': 15, 'font-weight': 700, fill: '#D9622A', texto: 'positivas · prefiero recorrerla' }, fondo);
-      crear('text', { x: 8, y: 508, 'font-size': 15, 'font-weight': 700, fill: COLOR.neg, texto: 'negativas · prefiero evitarla' }, fondo);
+      crear('text', { x: 8, y: 52, 'font-size': fs(15, 1.8), 'font-weight': 700, fill: '#D9622A', texto: 'positivas · prefiero recorrerla' }, fondo);
+      crear('text', { x: 8, y: MOVIL ? 500 : 508, 'font-size': fs(15, 1.8), 'font-weight': 700, fill: COLOR.neg, texto: 'negativas · prefiero evitarla' }, fondo);
       const conteos = crear('g', {}, svg);
       const nombres = crear('g', {}, svg);
       const capaMitades = crear('g', {}, svg);
@@ -928,13 +931,13 @@
         const cx = 150 + i * 300;
         const d = cd.res[c.id];
         crear('line', { x1: cx, x2: cx, y1: 100, y2: 470, stroke: '#fff', 'stroke-width': 1.5, opacity: .8 }, fondo);
-        crear('text', { x: cx, y: 580, 'text-anchor': 'middle', 'font-size': 21, 'font-weight': 600, fill: COLOR.tinta, texto: c.nombre }, nombres);
+        crear('text', { x: cx, y: 580, 'text-anchor': 'middle', 'font-size': fs(21, 1.6), 'font-weight': 600, fill: COLOR.tinta, texto: c.nombre }, nombres);
         ['actividad', 'seguridad'].forEach(v => {
           const x = columnaX(i, v);
-          crear('text', { x, y: 545, 'text-anchor': 'middle', 'font-size': 13, fill: COLOR.tinta2, texto: v }, fondo);
+          crear('text', { x, y: MOVIL ? 532 : 545, 'text-anchor': 'middle', 'font-size': fs(13, 1.5), fill: COLOR.tinta2, texto: v }, fondo);
           const p = v === 'actividad' ? d.ap : d.sp, q = v === 'actividad' ? d.an : d.sn;
-          crear('text', { x, y: BASE_Y - 12 - Math.ceil(p / L.POR) * L.CELDA, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: '#E0603A', texto: `+${p}` }, conteos);
-          crear('text', { x, y: BASE_Y + 26 + Math.ceil(q / L.POR) * L.CELDA, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: COLOR.neg, texto: `−${q}` }, conteos);
+          crear('text', { x, y: BASE_Y - 12 - Math.ceil(p / L.POR) * L.CELDA, 'text-anchor': 'middle', 'font-size': fs(15, 1.6), 'font-weight': 700, fill: '#E0603A', texto: `+${p}` }, conteos);
+          crear('text', { x, y: BASE_Y + 26 + Math.ceil(q / L.POR) * L.CELDA, 'text-anchor': 'middle', 'font-size': fs(15, 1.6), 'font-weight': 700, fill: COLOR.neg, texto: `−${q}` }, conteos);
         });
         const g = crear('g', { transform: `translate(${cx} ${BASE_Y})` }, capaMitades);
         const rA = Math.max(K * Math.sqrt(d.ap + d.an), 12), rS = Math.max(K * Math.sqrt(d.sp + d.sn), 12);
@@ -944,9 +947,9 @@
         dibujarMitad(svg, der, { r: rS, lado: 1, p: d.sp, n: d.sn });
         geo[c.id] = { cx, rA, rS, d, izq, der };
         const rel = relacionDe(d);
-        crear('text', { x: cx, y: 446, 'text-anchor': 'middle', 'font-size': 28, 'font-weight': 700, fill: rel.tipo === 'contradicen' ? '#C2386F' : COLOR.tinta, texto: rel.simbolo }, capaRel);
-        crear('text', { x: cx, y: 472, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: COLOR.tinta, texto: c.relacion }, capaRel);
-        crear('text', { x: cx, y: 494, 'text-anchor': 'middle', 'font-size': 13, fill: COLOR.tinta2, texto: rel.detalle || '' }, capaRel);
+        crear('text', { x: cx, y: 446, 'text-anchor': 'middle', 'font-size': fs(28, 1.4), 'font-weight': 700, fill: rel.tipo === 'contradicen' ? '#C2386F' : COLOR.tinta, texto: rel.simbolo }, capaRel);
+        crear('text', { x: cx, y: 472, 'text-anchor': 'middle', 'font-size': fs(16, 1.2), 'font-weight': 700, fill: COLOR.tinta, texto: c.relacion }, capaRel);
+        crear('text', { x: cx, y: 494, 'text-anchor': 'middle', 'font-size': 13, fill: COLOR.tinta2, texto: MOVIL ? '' : (rel.detalle || '') }, capaRel);
       });
 
       const destino = posicionesFichas(cd, L);
@@ -1066,13 +1069,13 @@
     const ysPar = [222, 334, 446, 558];
     const pares = [];
     ciudades.forEach(({ cd, x }) => {
-      crear('text', { x, y: 128, 'text-anchor': 'middle', 'font-size': 24, 'font-weight': 700, fill: COLOR.tinta, texto: cd.ciudad.nombre }, svg);
-      crear('text', { x, y: 150, 'text-anchor': 'middle', 'font-size': 13, fill: COLOR.tinta2, texto: `${cd.total} fichas · ${cd.ciudad.jornadas} jornadas` }, svg);
+      crear('text', { x, y: 128, 'text-anchor': 'middle', 'font-size': fs(24, 1.3), 'font-weight': 700, fill: COLOR.tinta, texto: cd.ciudad.nombre }, svg);
+      crear('text', { x, y: 150, 'text-anchor': 'middle', 'font-size': 13, fill: COLOR.tinta2, texto: MOVIL ? '' : `${cd.total} fichas · ${cd.ciudad.jornadas} jornadas` }, svg);
       const K = 32 / Math.sqrt(cd.maxLado);
       [...cd.calles].reverse().forEach((c, k) => {
         const g = crear('g', { class: 'par-puerto', transform: `translate(${x} ${ysPar[k]})`, tabindex: 0, role: 'button', 'aria-label': `${c.nombre}, ${cd.ciudad.nombre}: ${c.relacion}` }, svg);
         dibujarPar(svg, g, cd.res[c.id], K, { minimo: 8 });
-        crear('text', { x: 0, y: 54, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 600, fill: COLOR.tinta, texto: c.nombre }, g);
+        crear('text', { x: 0, y: 54, 'text-anchor': 'middle', 'font-size': fs(14, 1.2), 'font-weight': 600, fill: COLOR.tinta, texto: c.nombre }, g);
         pares.push({ g, ciudad: cd.ciudad.id, banda: c.rango, c, cd });
       });
     });
@@ -1122,10 +1125,10 @@
     const textos = crear('g', { opacity: 0 }, svg);
     const top = CY - R * COS - 4 * H;
     crear('line', { x1: CX, x2: CX, y1: top - 26, y2: CY + R * COS + 44, stroke: COLOR.tinta, 'stroke-opacity': .45, 'stroke-dasharray': '2 5' }, textos);
-    crear('text', { x: CX, y: top - 36, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: COLOR.posRojo, texto: 'actividad urbana' }, textos);
-    crear('text', { x: CX, y: CY + R * COS + 60, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: COLOR.neg, texto: 'seguridad' }, textos);
-    crear('text', { x: CX - 230, y: CY + R * COS + 60, 'text-anchor': 'end', 'font-size': 18, 'font-weight': 700, fill: COLOR.tinta, texto: 'Valparaíso' }, textos);
-    crear('text', { x: CX + 230, y: CY + R * COS + 60, 'font-size': 18, 'font-weight': 700, fill: COLOR.tinta, texto: 'Buenos Aires' }, textos);
+    crear('text', { x: CX, y: top - 36, 'text-anchor': 'middle', 'font-size': fs(16, 1.6), 'font-weight': 700, fill: COLOR.posRojo, texto: 'actividad urbana' }, textos);
+    crear('text', { x: CX, y: CY + R * COS + 60, 'text-anchor': 'middle', 'font-size': fs(16, 1.6), 'font-weight': 700, fill: COLOR.neg, texto: 'seguridad' }, textos);
+    crear('text', { x: CX - 230, y: CY + R * COS + 60, 'text-anchor': 'end', 'font-size': fs(18, 1.6), 'font-weight': 700, fill: COLOR.tinta, texto: 'Valparaíso' }, textos);
+    crear('text', { x: CX + 230, y: CY + R * COS + 60, 'font-size': fs(18, 1.6), 'font-weight': 700, fill: COLOR.tinta, texto: 'Buenos Aires' }, textos);
 
     let alto = 1;
     const LLEGA = 1300, SUBE0 = 1400, SUBE = 600, ENTRE = 340;
@@ -1160,9 +1163,10 @@
       svg.classList.toggle('is-reunido', t >= T);
     }
 
+    const RITMO = MOVIL ? .65 : 1;
     const rep = reproductor($('[data-reproductor]', seccion), {
-      duracion: T,
-      pintar,
+      duracion: T * RITMO,
+      pintar: t => pintar(t / RITMO),
       textos: { pista: ['Arrastra la línea para armar el mosaico', 'Arrastra hacia adelante o hacia atrás', 'Arrastra hacia atrás para desarmar el mosaico'], inicio: 'Armar el mosaico', fin: 'Desarmar el mosaico', pausa: 'Detener en esta capa', yendo: 'Deteniendo…', seguir: 'Siguiente capa', vuelta: 1 },
       paradas: [LLEGA / T, ...[0, 1, 2, 3].map(k => (SUBE0 + k * ENTRE + SUBE) / T)],
       alTerminar: dir => {
@@ -1418,6 +1422,27 @@
         }))
       ].join('');
     }).join('');
+    cont.insertAdjacentHTML('beforeend', datos.ciudades.map(ci => {
+      const cd = datos.porCiudad[ci.id];
+      const max = cd.maxValor;
+      return `<div class="bloques-movil" aria-hidden="true">
+        <p class="bloques-movil__ciudad"><strong>${ci.nombre}</strong> ${cd.total} fichas · ${ci.jornadas} jornadas</p>
+        <div class="bloques-movil__grilla">${[...cd.calles].reverse().map((c, i) => {
+          const d = cd.res[c.id];
+          const rel = relacionDe(d);
+          return `<article class="tarjeta-bloque">
+            <h5>${c.nombre}</h5>
+            <p class="tarjeta-bloque__var">Actividad urbana</p>
+            ${barraDivergente(d.ap, d.an, max, i * 120)}
+            <small><span class="texto-neg">−${d.an}</span> · <span class="texto-pos">+${d.ap}</span> · ${pct(d.ap, d.an)} +</small>
+            <p class="tarjeta-bloque__var">Seguridad</p>
+            ${barraDivergente(d.sp, d.sn, max, i * 120)}
+            <small><span class="texto-neg">−${d.sn}</span> · <span class="texto-pos">+${d.sp}</span> · ${pct(d.sp, d.sn)} +</small>
+            <div class="relacion relacion--${rel.tipo}" data-esfera="${ci.id}|${c.id}"><b aria-hidden="true">${rel.simbolo}</b><span>${c.relacion}</span></div>
+          </article>`;
+        }).join('')}</div>
+      </div>`;
+    }).join(''));
     $$('[data-esfera]', cont).forEach(el => {
       const [ci, id] = el.dataset.esfera.split('|');
       el.prepend(esferaSuelta(datos.porCiudad[ci].res[id], 44));
@@ -1451,39 +1476,52 @@
   function vistaJornadas(datos) {
     const svg = $('#vis-jornadas');
     if (!svg) return;
+    const movil = matchMedia('(max-width: 767.98px)').matches;
+    const F = movil ? 1.55 : 1;
     const columnas = [];
     datos.ciudades.forEach((ci, k) => {
       datos.porCiudad[ci.id].jornadas.forEach(j => columnas.push({ ...j, ciudad: ci, k }));
     });
     const max = Math.max(...columnas.map(c => Math.max(c.ap + c.sp, c.an + c.sn)));
-    const BASE = 190, ESC = 150 / max, ANCHO = 92, GAP = 40, X0 = 125;
+    const ESC = 150 / max, ANCHO = 92, GAP = 40, X0 = 70, ALTO_FILA = 470;
     const grupo = crear('g', {}, svg);
-    crear('line', { x1: 10, x2: 950, y1: BASE, y2: BASE, stroke: '#fff', 'stroke-width': 3 }, grupo);
-    crear('text', { x: 10, y: BASE - 12, 'font-size': 13, 'font-weight': 700, fill: '#D9622A', texto: 'positivas' }, grupo);
-    crear('text', { x: 10, y: BASE + 24, 'font-size': 13, 'font-weight': 700, fill: COLOR.neg, texto: 'negativas' }, grupo);
     const barras = [];
-    columnas.forEach((c, i) => {
-      const x = X0 + i * ANCHO + c.k * GAP;
-      [['actividad', c.ap, c.an, -14], ['seguridad', c.sp, c.sn, 14]].forEach(([v, p, q, dx]) => {
-        const cx = x + dx;
-        const rp = crear('rect', { x: cx - 11, y: BASE - 2, width: 22, height: 0, rx: 2, fill: COLOR.pos, 'data-alto': p * ESC }, grupo);
-        const rn = crear('rect', { x: cx - 11, y: BASE + 2, width: 22, height: 0, rx: 2, fill: COLOR.neg, 'data-alto': q * ESC }, grupo);
-        crear('text', { x: cx, y: BASE - 8 - p * ESC, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#D9622A', class: 'jornada__cifra', texto: p }, grupo);
-        crear('text', { x: cx, y: BASE + 16 + q * ESC, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: COLOR.neg, class: 'jornada__cifra', texto: q }, grupo);
-        crear('text', { x: cx, y: 355, 'text-anchor': 'middle', 'font-size': 10, fill: COLOR.tinta2, texto: v === 'actividad' ? 'A' : 'S' }, grupo);
-        barras.push({ rp, rn, i });
+    const filas = movil ? datos.ciudades.map((ci, k) => ({ ks: [k], dy: k * ALTO_FILA })) : [{ ks: datos.ciudades.map((ci, k) => k), dy: 0 }];
+    filas.forEach(({ ks, dy }) => {
+      const BASE = 190 + dy;
+      const cols = columnas.filter(c => ks.includes(c.k));
+      const xDe = c => X0 + cols.indexOf(c) * ANCHO + (movil ? 0 : c.k * GAP);
+      const xFin = movil ? xDe(cols[cols.length - 1]) + 46 : 1000;
+      crear('line', { x1: 40, x2: xFin, y1: BASE, y2: BASE, stroke: '#fff', 'stroke-width': 3 }, grupo);
+      crear('text', { x: 40, y: dy + 22, 'font-size': 13 * F, 'font-weight': 700, fill: '#D9622A', texto: 'positivas' }, grupo);
+      crear('text', movil ? { x: xFin, y: dy + 22, 'text-anchor': 'end', 'font-size': 13 * F, 'font-weight': 700, fill: COLOR.neg, texto: 'negativas' } : { x: 40, y: dy + 372, 'font-size': 13, 'font-weight': 700, fill: COLOR.neg, texto: 'negativas' }, grupo);
+      cols.forEach((c, i) => {
+        const x = xDe(c);
+        [['actividad', c.ap, c.an, -14], ['seguridad', c.sp, c.sn, 14]].forEach(([v, p, q, dx]) => {
+          const cx = x + dx;
+          const rp = crear('rect', { x: cx - 11, y: BASE - 2, width: 22, height: 0, rx: 2, fill: COLOR.pos, 'data-alto': p * ESC, 'data-base': BASE }, grupo);
+          const rn = crear('rect', { x: cx - 11, y: BASE + 2, width: 22, height: 0, rx: 2, fill: COLOR.neg, 'data-alto': q * ESC, 'data-base': BASE }, grupo);
+          crear('text', { x: cx, y: BASE - 8 - p * ESC, 'text-anchor': 'middle', 'font-size': 11 * F, 'font-weight': 700, fill: '#D9622A', class: 'jornada__cifra', texto: p }, grupo);
+          crear('text', { x: cx, y: BASE + 12 + 4 * F + q * ESC, 'text-anchor': 'middle', 'font-size': 11 * F, 'font-weight': 700, fill: COLOR.neg, class: 'jornada__cifra', texto: q }, grupo);
+          crear('text', { x: cx, y: dy + 355, 'text-anchor': 'middle', 'font-size': 10 * F, fill: COLOR.tinta2, texto: v === 'actividad' ? 'A' : 'S' }, grupo);
+          barras.push({ rp, rn, i: columnas.indexOf(c) });
+        });
+        crear('text', { x, y: dy + 395, 'text-anchor': 'middle', 'font-size': 13 * F, 'font-weight': 600, fill: COLOR.tinta, texto: c.etiqueta }, grupo);
       });
-      crear('text', { x, y: 395, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 600, fill: COLOR.tinta, texto: c.etiqueta }, grupo);
+      ks.forEach(k => {
+        const propias = cols.filter(c => c.k === k);
+        const x0 = xDe(propias[0]) - 30, x1 = xDe(propias[propias.length - 1]) + 30;
+        crear('line', { x1: x0, x2: x1, y1: dy + 418, y2: dy + 418, stroke: COLOR.tinta, 'stroke-width': 1.5 }, grupo);
+        crear('text', { x: (x0 + x1) / 2, y: dy + 440 + 4 * (F - 1), 'text-anchor': 'middle', 'font-size': 14 * F, 'font-weight': 700, fill: COLOR.tinta, texto: datos.ciudades[k].nombre }, grupo);
+      });
     });
-    datos.ciudades.forEach((ci, k) => {
-      const cols = columnas.filter(c => c.k === k);
-      const x0 = X0 + columnas.indexOf(cols[0]) * ANCHO + k * GAP - 30, x1 = X0 + columnas.indexOf(cols[cols.length - 1]) * ANCHO + k * GAP + 30;
-      crear('line', { x1: x0, x2: x1, y1: 418, y2: 418, stroke: COLOR.tinta, 'stroke-width': 1.5 }, grupo);
-      crear('text', { x: (x0 + x1) / 2, y: 440, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: COLOR.tinta, texto: ci.nombre }, grupo);
-    });
+    if (movil) {
+      const porFila = Math.max(...datos.ciudades.map((ci, k) => columnas.filter(c => c.k === k).length));
+      svg.setAttribute('viewBox', `0 0 ${X0 + (porFila - 1) * ANCHO + 56} ${filas.length * ALTO_FILA - 10}`);
+    }
     alVer(svg, () => barras.forEach(({ rp, rn, i }) => {
       [rp, rn].forEach((r, k) => {
-        const alto = Number(r.dataset.alto);
+        const alto = Number(r.dataset.alto), BASE = Number(r.dataset.base);
         if (REDUCIR) { r.setAttribute('height', alto); if (!k) r.setAttribute('y', BASE - 2 - alto); return; }
         const t0 = performance.now() + i * 90;
         const paso = ahora => {
@@ -1496,6 +1534,7 @@
       });
     }), .3);
   }
+
 
   /* ---------- cómo leer (camino opcional) ---------- */
 
